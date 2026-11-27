@@ -21,6 +21,7 @@ Host port `18084` and container name `m4-q4` must be available. Check existing c
 
 **Allowed edits:** `Dockerfile` (CMD and health URL path only), `recovery-review.md`. Preserve all other source, ports, responses, fixtures and probe enforcement. Do not suppress failures or fabricate output.
 
+
 ## Task 1: Repair startup command
 
 Build and run the original image:
